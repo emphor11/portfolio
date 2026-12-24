@@ -8,7 +8,7 @@ export type Project = {
   impact: string;
   techStack: string[];
   github: string;
-  liveUrl: string;
+  liveUrl?: string;
   category: Exclude<ProjectCategory, "All">;
   image: string;
   imageClassName?: string;
@@ -17,6 +17,31 @@ export type Project = {
 export const projectFilters: ProjectCategory[] = ["All", "Web", "AI"];
 
 export const projects: Project[] = [
+  {
+    name: "Kinetix",
+    slug: "kinetix",
+    description:
+      "Built a full-stack AI-assisted video production platform that automates turning video ideas into structured, rendered content through a 13-stage pipeline covering topic planning, narrative, script generation, scene breakdown, visual planning, timing, and Remotion rendering.",
+    learnings:
+      "Designed a deterministic-first, artifact-driven architecture where each stage outputs validated artifacts with run history and independent regeneration, combining rule-based processing with Gemini API generation and a FastAPI + React/TypeScript studio.",
+    impact:
+      "Orchestrated end-to-end automated video creation with SQLite artifact tracking, a React and TypeScript studio for managing projects and renders, and 620+ backend unit and integration tests for reliability.",
+    techStack: [
+      "Python",
+      "FastAPI",
+      "React",
+      "TypeScript",
+      "Remotion",
+      "Gemini API",
+      "Vite",
+      "SQLite",
+      "Pytest"
+    ],
+    github: "https://github.com/emphor11/yt_create_v2",
+    category: "AI",
+    image: "/images/projects/kinetix.png",
+    imageClassName: "object-center"
+  },
   {
     name: "Jurisight",
     slug: "jurisight",

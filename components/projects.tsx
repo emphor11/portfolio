@@ -96,12 +96,14 @@ export function Projects() {
                           GitHub
                         </Link>
                       </Button>
-                      <Button asChild className="flex-1">
-                        <Link href={project.liveUrl} target="_blank" rel="noreferrer">
-                          <ExternalLink className="h-4 w-4" />
-                          Live
-                        </Link>
-                      </Button>
+                      {project.liveUrl && (
+                        <Button asChild className="flex-1">
+                          <Link href={project.liveUrl} target="_blank" rel="noreferrer">
+                            <ExternalLink className="h-4 w-4" />
+                            Live
+                          </Link>
+                        </Button>
+                      )}
                     </div>
                   </CardContent>
                 </Card>
